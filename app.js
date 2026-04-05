@@ -1,4 +1,4 @@
-const API_URL = "https://api.greenapi.com";
+const API_URL = "https://1105.api.green-api.com";
 
 const idInstanceInput = document.getElementById("idInstance");
 const apiTokenInput = document.getElementById("apiTokenInstance");
